@@ -1,0 +1,7 @@
+# Terraform state files
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+# Terraform variable files containing secrets
+terraform.tfvars
+.terraform/ 
